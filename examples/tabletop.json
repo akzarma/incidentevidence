@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "sources": [
+    {"id":"src-a", "origin":"scheduler", "reference":"job-001", "collected_at":"2026-03-01T10:00:00Z", "sensitivity":"internal"},
+    {"id":"src-b", "origin":"review-notes", "reference":"note-017", "collected_at":"2026-03-01T11:00:00Z", "sensitivity":"restricted"}
+  ],
+  "claims": [
+    {"id":"claim-01", "summary":"The scheduled job completed.", "sensitivity":"public",
+     "links":[{"source_id":"src-a","stance":"supports"}], "review":{"by":"reviewer-01","at":"2026-03-01T12:00:00Z"}},
+    {"id":"claim-02", "summary":"Both records place completion before 10:00.", "sensitivity":"internal",
+     "links":[{"source_id":"src-b","stance":"contradicts"},{"source_id":"src-a","stance":"supports"}],
+     "review":{"by":"reviewer-02","at":"2026-03-01T12:00:00Z"}},
+    {"id":"claim-03", "summary":"The reviewer had already closed the exercise.", "sensitivity":"internal",
+     "links":[{"source_id":"src-b","stance":"contradicts"}], "review":{"by":"reviewer-02","at":"2026-03-01T12:00:00Z"}}
+  ]
+}
