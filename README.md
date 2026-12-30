@@ -1,5 +1,7 @@
 # IncidentEvidence
 
+[![Tests](https://github.com/akzarma/incidentevidence/actions/workflows/test.yml/badge.svg)](https://github.com/akzarma/incidentevidence/actions/workflows/test.yml) [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 When two incident notes disagree, a timeline alone does not say which conclusion is ready to share. IncidentEvidence turns a local JSON register of **claims**, **sources** and **recorded reviews** into a repeatable, claim-by-claim handoff report.
 
 It shows where evidence conflicts, where only background context exists and where a source was collected after the reviewer signed off. It does **not** decide what actually happened. The analyst supplies each link and its meaning.
@@ -87,3 +89,15 @@ Raw summaries, origin/reference pairs, reviewer IDs and timestamps are omitted f
 Small fixture-driven changes are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). Use invented records only. For general incident-response context, see [NIST SP 800-61 Rev. 3](https://doi.org/10.6028/NIST.SP.800-61r3); this library does not certify conformance.
 
 [MIT license](LICENSE).
+
+## Related projects
+
+Complementary, independent tools for financial engineering and security-control reviews:
+
+- [LedgerProof](https://github.com/akzarma/ledgerproof) — settlement reconciliation and double-entry ledger checks.
+- [PolicyProof](https://github.com/akzarma/policyproof) — review of change approval and separation-of-duties evidence.
+- [VendorBoundary](https://github.com/akzarma/vendorboundary) — vendor inventory and attestation review.
+- [PrivacyScope](https://github.com/akzarma/privacyscope) — schema-based data minimisation and retention.
+- [RecoveryProof](https://github.com/akzarma/recoveryproof) — synthetic restore exercise evidence and recovery objectives.
+
+Each tool is independently installable. These are early open-source releases with synthetic examples, not audited production security products.
